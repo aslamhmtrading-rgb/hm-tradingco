@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="H M Trading - Authorized Industrial Dealer & Stockist in Cuttack, Odisha. Suppliers of Sudo, Turboflex, Duckback, and Industrial Rubber products for Cement Plants and EPC.">
+    <title>H M Trading | Industrial Supply & Authorized Dealership | Cuttack</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto:wght@500;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* * INDUSTRIAL THEME CSS 
+         * Focus: Readability, Print-friendly, High Contrast
+         */
+        
+        :root {
+            --primary: #1F2A44;      /* Industrial Navy */
+            --secondary: #243A73;    /* Brighter Navy */
+            --text-main: #2B2B2B;    /* Charcoal */
+            --text-light: #555555;   /* Grey */
+            --bg-white: #FFFFFF;
+            --bg-section: #F5F6F7;   /* Light Grey */
+            --border: #D1D5DB;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--text-main);
+            line-height: 1.6;
+            background-color: var(--bg-white);
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Roboto', sans-serif;
+            color: var(--primary);
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+
+        /* --- UTILITIES --- */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: white;
+            padding: 12px 24px;
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border: none;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn:hover {
+            background-color: var(--primary);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid white;
+            margin-left: 10px;
+        }
+
+        .btn-outline:hover {
+            background-color: white;
+            color: var(--primary);
+        }
+
+        .section-padding { padding: 60px 0; }
+        .bg-light { background-color: var(--bg-section); }
+
+        /* --- HEADER & TOP BAR --- */
+        .top-bar {
+            background-color: var(--primary);
+            color: white;
+            padding: 8px 0;
+            font-size: 13px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .top-bar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header {
+            background: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 2px solid var(--primary);
+            padding: 5px 10px;
+        }
+
+        nav ul { display: flex; gap: 30px; }
+        nav a { 
+            font-family: 'Roboto', sans-serif;
+            font-weight: 600;
+            font-size: 14px;
+            text-transform: uppercase;
+            color: var(--primary);
+        }
+        nav a:hover { color: var(--secondary); text-decoration: underline; }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            /* Placeholder for Industrial Warehouse Image */
+            background-image: linear-gradient(rgba(31, 42, 68, 0.8), rgba(31, 42, 68, 0.7)), 
+                              url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 550px;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+
+        .hero h1 {
+            color: white;
+            font-size: 42px;
+            margin-bottom: 20px;
+            max-width: 800px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            max-width: 700px;
+            color: #E0E0E0;
+        }
+
+        /* --- ABOUT & GST --- */
+        .about-box {
+            border-left: 5px solid var(--secondary);
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .gst-tag {
+            background: #E8E8E8;
+            padding: 5px 10px;
+            font-family: monospace;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 10px;
+            border: 1px solid #ccc;
+        }
+
+        /* --- DEALERSHIPS (GRID) --- */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid var(--border);
+            padding: 30px;
+        }
+
+        .card h3 {
+            border-bottom: 2px solid var(--bg-section);
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+
+        .card ul {
+            list-style: disc;
+            margin-left: 20px;
+            color: var(--text-light);
+        }
+        
+        .card li { margin-bottom: 8px; }
+
+        /* --- INDUSTRIES (4 COL) --- */
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .industry-card {
+            background: white;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid var(--border);
+        }
+        
+        .industry-card h4 { font-size: 18px; margin-bottom: 10px; }
+        .industry-card p { font-size: 13px; color: var(--text-light); }
+
+        /* --- CONTACT & FORM --- */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .form-group { margin-bottom: 15px; }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .form-group input, 
+        .form-group select, 
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 14px;
+        }
+
+        .form-group textarea { height: 100px; resize: vertical; }
+
+        .contact-info-item {
+            margin-bottom: 20px;
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .contact-icon {
+            color: var(--secondary);
+            margin-right: 15px;
+            font-weight: bold;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: var(--primary);
+            color: #ccc;
+            padding: 40px 0 20px;
+            font-size: 14px;
+        }
+        
+        footer h4 { color: white; border-bottom: 1px solid #444; padding-bottom: 10px; }
+        footer p { margin-bottom: 10px; }
+        footer a { color: white; text-decoration: underline; }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 30px; }
+            .nav-container { flex-direction: column; height: auto; padding: 15px 0; }
+            nav ul { flex-wrap: wrap; justify-content: center; gap: 15px; margin-top: 15px; }
+            .grid-2, .grid-4, .contact-grid { grid-template-columns: 1fr; }
+            .top-bar .container { flex-direction: column; text-align: center; gap: 5px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container">
+            <span>GST: 21AQKPK3505A1ZM</span>
+            <span><a href="tel:+919937125323">Call Support: +91 9937125323</a> | <a href="mailto:aslam.hmtrading@gmail.com">aslam.hmtrading@gmail.com</a></span>
+        </div>
+    </div>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo">H M TRADING</div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Industrial Supply Partner for Cement Plants & Infrastructure Projects</h1>
+            <p>Authorized Dealer for SUDO, Turboflex, Duckback, and Industrial Rubber. Supplying authentic engineering consumables across Odisha and Eastern India.</p>
+            <div style="margin-top: 20px;">
+                <a href="#contact" class="btn">Request Quote</a>
+                <a href="#products" class="btn btn-outline">View Catalog</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="about-box">
+                <h2>About H M Trading</h2>
+                <p>Located in Cuttack, Odisha, H M Trading is a premier industrial trading house and authorized stockist serving the heavy industry sector. We specialize in the procurement and supply of critical maintenance, repair, and operations (MRO) goods for cement plants, EPC contractors, and infrastructure projects.</p>
+            </div>
+            <p><strong>Our Commitment:</strong> We do not deal in generic substitutes. We supply factory-authorized, genuine products ensuring the safety and efficiency of your plant operations.</p>
+            <div class="gst-tag">GST Registered: 21AQKPK3505A1ZM</div>
+        </div>
+    </section>
+
+    <section id="products" class="section-padding bg-light">
+        <div class="container">
+            <h2>Authorized Dealerships</h2>
+            <p style="margin-bottom: 30px;">We hold direct authorization certificates for the following brands:</p>
+            
+            <div class="grid-2">
+                <div class="card">
+                    <h3>SUDO</h3>
+                    <p><strong>Specialized Polymer Products</strong></p>
+                    <p>High-performance gaskets and sealing solutions for high-pressure industrial environments.</p>
+                    <br>
+                    <ul>
+                        <li>Synthetic Rubber Gaskets</li>
+                        <li>Polymer Seals</li>
+                        <li>Vibration Isolators</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>TURBOFLEX</h3>
+                    <p><strong>Power Transmission Couplings</strong></p>
+                    <p>Heavy-duty flexible disc couplings used in turbines, compressors, and pumps.</p>
+                    <br>
+                    <ul>
+                        <li>Laminated Disc Couplings</li>
+                        <li>Flexible Power Transmission Units</li>
+                        <li>Spare Disc Packs</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>DUCKBACK / UDYOGI / KARAM</h3>
+                    <p><strong>Industrial Safety & PPE</strong></p>
+                    <p>Complete safety solutions for hazardous work environments.</p>
+                    <br>
+                    <ul>
+                        <li>Industrial Rainwear (Duckback)</li>
+                        <li>Safety Shoes & Helmets (Udyogi)</li>
+                        <li>Fall Protection Harnesses (Karam)</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>HERO RUBBER INDUSTRIES</h3>
+                    <p><strong>Industrial Hoses & Sheets</strong></p>
+                    <p>Durable rubber products for fluid transfer and insulation.</p>
+                    <br>
+                    <ul>
+                        <li>High Pressure Hoses</li>
+                        <li>Rubber Sheets & Mats</li>
+                        <li>Conveyor Accessories</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <h2>Other Industrial Supplies</h2>
+            <div class="grid-2">
+                <div>
+                    <h4>Mechanical Consumables</h4>
+                    <ul>
+                        <li>• Welding Electrodes & Accessories</li>
+                        <li>• Industrial Fasteners (High Tensile)</li>
+                        <li>• Bearings & Plummer Blocks</li>
+                        <li>• Power Tools (Bosch/Makita)</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Plant Maintenance</h4>
+                    <ul>
+                        <li>• Conveyor Belt Fasteners</li>
+                        <li>• Industrial Lubricants & Greases</li>
+                        <li>• Hydraulic Pipes & Fittings</li>
+                        <li>• Hand Tools & Spanners</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-light">
+        <div class="container">
+            <h2>Industries We Serve</h2>
+            <div class="grid-4" style="margin-top: 30px;">
+                <div class="industry-card">
+                    <h4>Cement Plants</h4>
+                    <p>Kiln maintenance, conveyor systems, and crushing units.</p>
+                </div>
+                <div class="industry-card">
+                    <h4>EPC Contractors</h4>
+                    <p>Bulk material supply for site setup and fabrication.</p>
+                </div>
+                <div class="industry-card">
+                    <h4>Infrastructure</h4>
+                    <p>Bridge, road, and dam construction project supplies.</p>
+                </div>
+                <div class="industry-card">
+                    <h4>Maintenance</h4>
+                    <p>General factory maintenance and shutdown supplies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" style="background: var(--primary); color: white; text-align: center;">
+        <div class="container">
+            <h2>Our Quality Guarantee</h2>
+            <p style="max-width: 800px; margin: 0 auto; color: #ddd;">
+                We understand the cost of downtime. Every product supplied by H M Trading comes with original manufacturer test certificates (MTC) and warranty where applicable. We permit pre-dispatch inspection at our Cuttack warehouse.
+            </p>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-grid">
+                
+                <div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <strong>Head Office & Warehouse:</strong><br>
+                            H M Trading<br>
+                            Cuttack, Odisha, India<br>
+                            Pin: 753001
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <strong>Phone:</strong><br>
+                            <a href="tel:+919937125323">+91 9937125323</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <strong>Email:</strong><br>
+                            <a href="mailto:aslam.hmtrading@gmail.com">aslam.hmtrading@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">🕒</div>
+                        <div>
+                            <strong>Business Hours:</strong><br>
+                            Mon - Sat: 9:30 AM - 7:30 PM<br>
+                            Sunday: Closed
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 20px;">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d119642.84654947935!2d85.79588005!3d20.463175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a190d8329600d9b%3A0x7e834947e2264560!2sCuttack%2C%20Odisha!5e0!3m2!1sen!2sin!4v1689123456789!5m2!1sen!2sin" 
+                            width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+
+                <div class="bg-light" style="padding: 30px; border: 1px solid var(--border);">
+                    <h3>Get a Price Quote</h3>
+                    <form id="quoteForm" onsubmit="sendEmail(event)">
+                        <div class="form-group">
+                            <label>Full Name *</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Company Name *</label>
+                            <input type="text" id="company" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number *</label>
+                            <input type="tel" id="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Product(s) Required</label>
+                            <select id="productType">
+                                <option>SUDO / Gaskets</option>
+                                <option>Turboflex Couplings</option>
+                                <option>Safety Equipment</option>
+                                <option>Hoses / Rubber Sheets</option>
+                                <option>General Consumables</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Message / Specifications / Quantity</label>
+                            <textarea id="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%;">Send Request</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="grid-4" style="gap: 40px;">
+                <div style="grid-column: span 2;">
+                    <h4>H M Trading</h4>
+                    <p>Your trusted partner for industrial supplies in Eastern India. Committed to quality, authenticity, and timely delivery.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Legal</h4>
+                    <p>GST: 21AQKPK3505A1ZM</p>
+                    <p>&copy; 2025 H M Trading. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function sendEmail(e) {
+            e.preventDefault();
+            
+            // Collect Data
+            const name = document.getElementById('name').value;
+            const company = document.getElementById('company').value;
+            const phone = document.getElementById('phone').value;
+            const product = document.getElementById('productType').value;
+            const message = document.getElementById('message').value;
+
+            // Construct Email Body
+            const emailBody = `
+NEW QUOTE REQUEST FROM WEBSITE
+--------------------------------
+Name: ${name}
+Company: ${company}
+Phone: ${phone}
+Product Interest: ${product}
+--------------------------------
+Message:
+${message}
+            `;
+
+            // Open Mail Client
+            window.location.href = `mailto:aslam.hmtrading@gmail.com?subject=WEB INQUIRY: ${company}&body=${encodeURIComponent(emailBody)}`;
+        }
+    </script>
+
+</body>
+</html>
